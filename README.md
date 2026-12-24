@@ -4,7 +4,7 @@
 
 ## 立即使用
 
-[打开网页版](https://lotteryecho.tokenme.space/) · [查看最新版本与更新说明](https://github.com/Neuxsbot/lotteryecho/releases/latest)
+[打开网页版](https://lotteryecho.tokenme.space/)
 
 ## 产品界面
 
@@ -54,14 +54,17 @@
 
 ## 应用下载
 
-所有已发布安装包均放在 [GitHub Releases](https://github.com/Neuxsbot/lotteryecho/releases/latest)。
+客户端版本与全部安装包统一发布在 [GitHub Releases](https://github.com/Neuxsbot/lotteryecho/releases/latest)，网页版可直接打开，无需下载客户端。
 
-- **Windows 10/11（x64）**：[下载安装器](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.0-win32-x64.exe)
-- **macOS（Apple 芯片）**：[下载 DMG](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.0-darwin-arm64.dmg)
-- **macOS（Intel）**：[下载 DMG](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.0-darwin-x64.dmg)
-- **Linux（x64）**：[下载 AppImage](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.0-linux-x86_64.AppImage) · [下载 Debian 安装包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.0-linux-amd64.deb)
-- **Android**：[下载 APK 测试版](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-Android-debug.apk)。这是调试签名测试包，尚未配置正式发布签名。
-- **iPhone/iPad**：正式设备包需要 Apple 签名配置。iOS 模拟器构建包不能安装到 iPhone/iPad，配置完成后会在 Releases 页面更新。
+- **Windows 10/11（x64）**：[下载安装器](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-win32-x64.exe)
+- **macOS（Apple 芯片）**：[DMG 安装包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-darwin-arm64.dmg) · [ZIP 压缩包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-darwin-arm64.zip)
+- **macOS（Intel）**：[DMG 安装包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-darwin-x64.dmg) · [ZIP 压缩包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-darwin-x64.zip)
+- **Linux（x64）**：[AppImage](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-linux-x86_64.AppImage) · [Debian 安装包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-linux-amd64.deb)
+- **Android**：[下载 APK](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-Android-debug.apk)，当前为调试签名测试包。
+- **iPhone/iPad**：iOS 模拟器构建不能安装到手机或平板。真机 IPA 需完成 Apple 签名配置后发布。
+- **网页版**：[立即打开回声工作台](https://lotteryecho.tokenme.space/)
+
+macOS 安装包目前未进行 Apple 公证，首次打开可能需要在系统安全提示中手动允许。
 
 ## 搜索关键词
 
