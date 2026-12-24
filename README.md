@@ -44,14 +44,14 @@
 
 ## 应用下载
 
-所有已发布安装包均放在 [GitHub Releases](https://github.com/Neuxsbot/lotteryecho/releases/latest)。如果下载链接尚未显示，请先打开 Releases 页面查看当前版本资产。
+所有已发布安装包均放在 [GitHub Releases](https://github.com/Neuxsbot/lotteryecho/releases/latest)。
 
 - **Windows 10/11（x64）**：[下载安装器](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.0-win32-x64.exe)
-- **macOS（Apple 芯片）**：[下载 DMG](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.0-mac-arm64.dmg)
-- **macOS（Intel）**：[下载 DMG](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.0-mac-x64.dmg)
-- **Linux（x64）**：[下载 AppImage](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.0-linux-x64.AppImage) · [下载 Debian 安装包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.0-linux-x64.deb)
-- **Android**：[下载 APK 测试版](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-Android-debug.apk)
-- **iPhone/iPad**：正式设备包需要 Apple 签名配置。模拟器构建包不能安装到 iPhone/iPad，正式包发布后会在 Releases 页面更新。
+- **macOS（Apple 芯片）**：[下载 DMG](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.0-darwin-arm64.dmg)
+- **macOS（Intel）**：[下载 DMG](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.0-darwin-x64.dmg)
+- **Linux（x64）**：[下载 AppImage](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.0-linux-x86_64.AppImage) · [下载 Debian 安装包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.0-linux-amd64.deb)
+- **Android**：[下载 APK 测试版](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-Android-debug.apk)。这是调试签名测试包，尚未配置正式发布签名。
+- **iPhone/iPad**：正式设备包需要 Apple 签名配置。iOS 模拟器构建包不能安装到 iPhone/iPad，配置完成后会在 Releases 页面更新。
 
 ## 项目仓库
 
