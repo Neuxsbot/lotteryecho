@@ -1,23 +1,58 @@
-# 回声 LotteryEcho
+# 回声（LotteryEcho）
 
-回声是 NEUXSBOT 提供的 AI 彩票数据分析与购彩记录复盘工作台。网页版可直接访问，桌面版与移动版安装包从本页下载。
+回声是 NEUXSBOT 的 AI 彩票数据分析与购彩记录复盘工作台。用户可选择彩种、玩法、历史期数和模型，在对话中查看数据依据、继续追问，并管理自己的历史记录。
 
-## 网页版
+## 立即使用
 
-[打开 LotteryEcho 网页版](https://lotteryecho.tokenme.space/)
+[打开网页版](https://lotteryecho.tokenme.space/) · [查看最新版本与更新说明](https://github.com/Neuxsbot/lotteryecho/releases/latest)
+
+## 支持彩种与玩法
+
+目前支持大乐透、双色球、七星彩、排列5、福彩3D、排列3和快乐8。玩法按彩种提供，例如大乐透和双色球的单式、复式、胆拖，七星彩和排列5的按位选数，福彩3D和排列3的直选、组三、组六，以及快乐8的选十、选九、选八、选五。
+
+## 主要功能
+
+### 历史开奖与走势
+
+- 查询最新开奖、历史期号和开奖记录，可在彩种间切换查看。
+- 选择最近 50、100、500、1000 期或全部可用历史作为分析样本，实际范围按账号权限返回。
+- 查看号码频次、冷热与遗漏、奇偶、和值、跨度、分区、位置分布、红蓝球或前后区等样本特征。
+- 查看号码重复间隔、分区变化和相邻期开奖状态转移等统计视角。
+
+### AI 对话分析
+
+选择彩种、玩法、样本期数、可用模型和参考组合数量后，AI 会依据所选范围内的真实历史开奖与统计结果解释分析依据并生成候选组合。可在同一对话继续补充问题或调整分析要求，号码格式会按彩种规则校验。
+
+统计与模型输出用于整理历史样本和提供参考，无法预测或保证未来开奖结果，也不构成中奖或收益承诺。
+
+### 记录整理与复盘
+
+- 上传图片或文件，或粘贴表格记录，整理自己的购彩记录。
+- 对照开奖结果复核记录，也可回看号码组合在所选历史样本中的表现。
+- 登录后保存记录，之后可在对话中继续调用。
+- 私人资料可按文件夹整理，并在需要时用于对话分析。
+
+### MCP 客户端接入
+
+回声也可作为 MCP 服务接入支持 MCP 的 AI 客户端。可以按需查询彩种目录、最新开奖、历史记录和期号，检查记录格式、复盘号码，或在获授权的历史样本上调用模型生成参考组合。
+
+## 账号与数据
+
+使用 NEUXSBOT 中转站账号登录。模型列表按账号可用权限显示，模型调用消耗对应账号余额。未登录时可查看有限范围的公开开奖数据，登录后可使用账号权限内的历史数据、对话记录、购彩记录和会员权益。
+
+客户端不内置完整开奖数据库或模型。开奖数据和模型服务由 NEUXSBOT 服务端按账号权限提供。个人记录按账号隔离，模型生成内容与历史统计仅供参考。
 
 ## 应用下载
 
-[查看全部版本与更新说明](https://github.com/Neuxsbot/lotteryecho/releases/latest)
+所有已发布安装包均放在 [GitHub Releases](https://github.com/Neuxsbot/lotteryecho/releases/latest)。如果下载链接尚未显示，请先打开 Releases 页面查看当前版本资产。
 
 - **Windows 10/11（x64）**：[下载安装器](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.0-win32-x64.exe)
 - **macOS（Apple 芯片）**：[下载 DMG](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.0-mac-arm64.dmg)
 - **macOS（Intel）**：[下载 DMG](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.0-mac-x64.dmg)
 - **Linux（x64）**：[下载 AppImage](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.0-linux-x64.AppImage) · [下载 Debian 安装包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.0-linux-x64.deb)
 - **Android**：[下载 APK 测试版](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-Android-debug.apk)
+- **iPhone/iPad**：正式设备包需要 Apple 签名配置。模拟器构建包不能安装到 iPhone/iPad，正式包发布后会在 Releases 页面更新。
 
-iPhone/iPad 正式安装包需要 Apple 设备签名配置。当前构建产物若为模拟器包，不适用于 iPhone/iPad 用户安装。
+## 项目仓库
 
-## 说明
-
-本仓库仅用于介绍 LotteryEcho、进入网页版及下载已发布应用。产品源码保存在 NEUXSBOT 私有仓库。彩票数据、会员权益和 AI 模型调用由服务端提供，分析内容仅供参考，不构成中奖或收益承诺。
+此公开仓库用于产品介绍、网页版入口和应用下载。产品源码保存在 NEUXSBOT 私有仓库，不在此处公开。
