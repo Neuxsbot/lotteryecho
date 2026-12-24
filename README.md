@@ -1,10 +1,14 @@
 # 回声（LotteryEcho）
 
-回声是 NEUXSBOT 的 AI 彩票数据分析与购彩记录复盘工作台。用户可选择彩种、玩法、历史期数和模型，在对话中查看数据依据、继续追问，并管理自己的历史记录。
+回声（LotteryEcho）是 NEUXSBOT 的 AI 彩票数据分析与购彩记录复盘工作台，支持彩票历史开奖查询、走势图统计、AI 对话分析和记录复盘。用户可选择彩种、玩法、历史期数和可用模型，在对话中查看数据依据、继续追问，并管理自己的历史记录。
 
 ## 立即使用
 
 [打开网页版](https://lotteryecho.tokenme.space/) · [查看最新版本与更新说明](https://github.com/Neuxsbot/lotteryecho/releases/latest)
+
+## 产品界面
+
+![回声 LotteryEcho AI 彩票数据分析与多轮对话工作台](assets/screenshots/lotteryecho-ai-chat-analysis.png)
 
 ## 支持彩种与玩法
 
@@ -14,6 +18,8 @@
 
 ### 历史开奖与走势
 
+![LotteryEcho 彩票历史开奖查询与走势图分析](assets/screenshots/lotteryecho-lottery-history-trends.png)
+
 - 查询最新开奖、历史期号和开奖记录，可在彩种间切换查看。
 - 选择最近 50、100、500、1000 期或全部可用历史作为分析样本，实际范围按账号权限返回。
 - 查看号码频次、冷热与遗漏、奇偶、和值、跨度、分区、位置分布、红蓝球或前后区等样本特征。
@@ -21,11 +27,15 @@
 
 ### AI 对话分析
 
+![回声 AI 彩票分析结果与历史数据分析理由](assets/screenshots/lotteryecho-ai-analysis-results.png)
+
 选择彩种、玩法、样本期数、可用模型和参考组合数量后，AI 会依据所选范围内的真实历史开奖与统计结果解释分析依据并生成候选组合。可在同一对话继续补充问题或调整分析要求，号码格式会按彩种规则校验。
 
 统计与模型输出用于整理历史样本和提供参考，无法预测或保证未来开奖结果，也不构成中奖或收益承诺。
 
 ### 记录整理与复盘
+
+![LotteryEcho 私人知识库文件夹与资料对话调用设置](assets/screenshots/lotteryecho-private-knowledge-base.png)
 
 - 上传图片或文件，或粘贴表格记录，整理自己的购彩记录。
 - 对照开奖结果复核记录，也可回看号码组合在所选历史样本中的表现。
@@ -52,6 +62,10 @@
 - **Linux（x64）**：[下载 AppImage](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.0-linux-x86_64.AppImage) · [下载 Debian 安装包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.0-linux-amd64.deb)
 - **Android**：[下载 APK 测试版](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-Android-debug.apk)。这是调试签名测试包，尚未配置正式发布签名。
 - **iPhone/iPad**：正式设备包需要 Apple 签名配置。iOS 模拟器构建包不能安装到 iPhone/iPad，配置完成后会在 Releases 页面更新。
+
+## 搜索关键词
+
+AI 彩票分析工具、彩票数据分析、彩票历史开奖查询、彩票走势图、购彩记录复盘、大乐透分析、双色球分析、Lottery AI analysis、lottery results、lottery data analysis。
 
 ## 项目仓库
 
