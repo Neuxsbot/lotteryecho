@@ -60,11 +60,19 @@
 - **macOS（Apple 芯片）**：[DMG 安装包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-darwin-arm64.dmg) · [ZIP 压缩包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-darwin-arm64.zip)
 - **macOS（Intel）**：[DMG 安装包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-darwin-x64.dmg) · [ZIP 压缩包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-darwin-x64.zip)
 - **Linux（x64）**：[AppImage](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-linux-x86_64.AppImage) · [Debian 安装包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-linux-amd64.deb)
-- **Android**：[下载 APK](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-Android-debug.apk)，当前为调试签名测试包。
-- **iPhone/iPad**：iOS 模拟器构建不能安装到手机或平板。真机 IPA 需完成 Apple 签名配置后发布。
+- **Android 7.0 及以上**：[下载 0.2.4 正式签名 APK](https://github.com/Neuxsbot/lotteryecho/releases/download/v0.2.3/LotteryEcho-Android-0.2.4.apk)
+- **iPhone / iPad**　[用 Safari 打开网页版](https://lotteryecho.tokenme.space/)，可选“添加到主屏幕”。目前尚无正式签名的 IPA。
 - **网页版**：[立即打开回声工作台](https://lotteryecho.tokenme.space/)
 
 macOS 安装包目前未进行 Apple 公证，首次打开可能需要在系统安全提示中手动允许。
+
+### Android 手机端
+
+![回声 Android 版的玩法选择、期数滑块和开奖走势图](assets/screenshots/lotteryecho-android-024.png)
+
+从 0.2.4 开始，回声使用固定的安卓签名。启动时自动检查更新，发现新版会下载并校验安装包，最后由你在安卓系统中确认安装。也可在「我的 → 关于」中手动检测。
+
+如果手机上装过旧调试版，请先备份仅保存在本机的资料，再卸载旧版并安装正式签名版。旧版与正式版签名不同，无法直接覆盖。
 
 ## 搜索关键词
 
