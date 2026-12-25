@@ -60,7 +60,7 @@
 - **macOS（Apple 芯片）**：[DMG 安装包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-darwin-arm64.dmg) · [ZIP 压缩包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-darwin-arm64.zip)
 - **macOS（Intel）**：[DMG 安装包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-darwin-x64.dmg) · [ZIP 压缩包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-darwin-x64.zip)
 - **Linux（x64）**：[AppImage](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-linux-x86_64.AppImage) · [Debian 安装包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-linux-amd64.deb)
-- **Android 7.0 及以上**：[下载 0.2.5 正式签名 APK](https://github.com/Neuxsbot/lotteryecho/releases/download/v0.2.3/LotteryEcho-Android-0.2.5.apk) · [官网备用下载](https://lotteryecho.tokenme.space/downloads/LotteryEcho-Android-0.2.5.apk)
+- **Android 7.0 及以上**：[下载 0.2.6 正式签名 APK](https://github.com/Neuxsbot/lotteryecho/releases/download/v0.2.3/LotteryEcho-Android-0.2.6.apk) · [官网备用下载](https://lotteryecho.tokenme.space/downloads/LotteryEcho-Android-0.2.6.apk)
 - **iPhone / iPad**　[用 Safari 打开网页版](https://lotteryecho.tokenme.space/)，可选“添加到主屏幕”。目前尚无正式签名的 IPA。
 - **网页版**：[立即打开回声工作台](https://lotteryecho.tokenme.space/)
 
@@ -68,9 +68,13 @@ macOS 安装包目前未进行 Apple 公证，首次打开可能需要在系统�
 
 ### Android 手机端
 
-![回声 Android 0.2.5 首页、拍照输入和双色球走势图](assets/screenshots/lotteryecho-android-025.png)
+![回声 Android 0.2.6 切换模型和思考深度、按住说话、上滑取消](assets/screenshots/lotteryecho-android-026.png)
 
-左右滑动选择分析方法，点顶栏切换模型和思考等级。点击相机可以拍照，按住麦克风说话，松开转成可编辑的文字，上滑取消。语音识别需要手机系统支持。输入文字或添加附件后即可发送。
+- **切换模型**　点顶栏模型名，左侧选分组，右侧选模型。菜单底部的五档思考深度始终可见。
+- **按住说话**　点麦克风切换到语音模式，按住输入区说话。绿色声波随音量变化，松手发送。上滑到声波变红，松手取消。也可以直接长按麦克风。
+- **输入文字和图片**　点键盘图标切回文字输入，点相机拍照，点加号选择图片或文件。
+
+安卓客户端内置中文语音识别，录音在本机处理。首次使用请允许麦克风权限。登录后松手会将识别文字发给所选模型。专有名词、数字可能识别有误。
 
 注册完成后会回到登录框。登录后打开「我的」，可以查看余额、套餐、剩余天数和推广信息，也可以设置出生资料和私人知识库。
 
