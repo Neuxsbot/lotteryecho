@@ -60,13 +60,13 @@
 
 ## 应用下载
 
-[0.2.7 更新说明](https://github.com/Neuxsbot/lotteryecho/releases/tag/v0.2.7)　·　Android、Windows 和 Linux 已更新。macOS 客户端仍为 0.2.3，可在网页版使用新功能。
+[0.2.7 更新说明](https://github.com/Neuxsbot/lotteryecho/releases/tag/v0.2.7)　·　Android 已更新至 0.2.8，Windows 和 Linux 为 0.2.7。macOS 客户端仍为 0.2.3，可在网页版使用新功能。
 
 - **Windows 10/11（x64）**：[下载安装器](https://github.com/Neuxsbot/lotteryecho/releases/download/v0.2.7/LotteryEcho-0.2.7-win32-x64.exe)
 - **macOS（Apple 芯片）**：[DMG 安装包](https://github.com/Neuxsbot/lotteryecho/releases/download/v0.2.3/LotteryEcho-0.2.3-darwin-arm64.dmg) · [ZIP 压缩包](https://github.com/Neuxsbot/lotteryecho/releases/download/v0.2.3/LotteryEcho-0.2.3-darwin-arm64.zip)
 - **macOS（Intel）**：[DMG 安装包](https://github.com/Neuxsbot/lotteryecho/releases/download/v0.2.3/LotteryEcho-0.2.3-darwin-x64.dmg) · [ZIP 压缩包](https://github.com/Neuxsbot/lotteryecho/releases/download/v0.2.3/LotteryEcho-0.2.3-darwin-x64.zip)
 - **Linux（x64）**：[AppImage](https://github.com/Neuxsbot/lotteryecho/releases/download/v0.2.7/LotteryEcho-0.2.7-linux-x86_64.AppImage) · [Debian 安装包](https://github.com/Neuxsbot/lotteryecho/releases/download/v0.2.7/LotteryEcho-0.2.7-linux-amd64.deb)
-- **Android 7.0 及以上**：[下载 0.2.7 正式签名 APK](https://github.com/Neuxsbot/lotteryecho/releases/download/v0.2.7/LotteryEcho-Android-0.2.7.apk) · [官网备用下载](https://lotteryecho.tokenme.space/downloads/LotteryEcho-Android-0.2.7.apk)
+- **Android 7.0 及以上**：[下载 0.2.8 正式签名 APK](https://github.com/Neuxsbot/lotteryecho/releases/download/v0.2.7/LotteryEcho-Android-0.2.8.apk) · [官网备用下载](https://lotteryecho.tokenme.space/downloads/LotteryEcho-Android-0.2.8.apk)
 - **iPhone / iPad**　[用 Safari 打开网页版](https://lotteryecho.tokenme.space/)，可选“添加到主屏幕”。目前尚无正式签名的 IPA。
 - **网页版**：[立即打开回声工作台](https://lotteryecho.tokenme.space/)
 
@@ -74,7 +74,7 @@ Windows 安装包尚未进行代码签名。macOS 安装包目前未进行 Apple
 
 ### Android 手机端
 
-![回声 Android 0.2.7 思考深度、对话生图与启动更新说明](assets/screenshots/lotteryecho-android-027.png)
+![回声 Android 0.2.8 思考深度、对话生图与启动更新说明](assets/screenshots/lotteryecho-android-027.png)
 
 - **切换模型**　点顶栏「思考深度」，左侧选分组，右侧选模型。底部可调五档深度，收起后顶栏只显示当前深度。
 - **按住说话**　点麦克风切换到语音模式，按住输入区说话。绿色声波随音量变化，松手发送。上滑到声波变红，松手取消。也可以直接长按麦克风。
