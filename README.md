@@ -4,7 +4,7 @@
 
 ## 立即使用
 
-[打开网页版](https://lotteryecho.tokenme.space/)
+[打开网页版](https://lotteryecho.tokenme.space/)　·　[下载客户端](#应用下载)
 
 ## 产品界面
 
@@ -33,6 +33,12 @@
 
 统计与模型输出用于整理历史样本和提供参考，无法预测或保证未来开奖结果，也不构成中奖或收益承诺。
 
+### 对话生图
+
+在模型菜单里切换到图片组，选好模型，输入画面描述即可生成图片。支持参考图的模型也可以上传图片后编辑。生成的图片可以保存到设备，也能在本机的原对话中查看。
+
+计费分组随服务端目录刷新，优先列出高倍率 GPT 对话组，保留生图组，隐藏视频组。分组改名或倍率变化时，先重新确认模型再发送。
+
 ### 记录整理与复盘
 
 ![LotteryEcho 私人知识库文件夹与资料对话调用设置](assets/screenshots/lotteryecho-private-knowledge-base.png)
@@ -40,7 +46,7 @@
 - 上传图片或文件，或粘贴表格记录，整理自己的购彩记录。
 - 对照开奖结果复核记录，也可回看号码组合在所选历史样本中的表现。
 - 登录后保存记录，之后可在对话中继续调用。
-- 私人资料可按文件夹整理，并在需要时用于对话分析。
+- 在「私人知识库」中选择资料文件夹。开启「自动引用资料」后，文件夹中已导入的资料会随分析对话发给模型。
 
 ### MCP 客户端接入
 
@@ -54,31 +60,31 @@
 
 ## 应用下载
 
-客户端版本与全部安装包统一发布在 [GitHub Releases](https://github.com/Neuxsbot/lotteryecho/releases/latest)，网页版可直接打开，无需下载客户端。
+[0.2.7 更新说明](https://github.com/Neuxsbot/lotteryecho/releases/tag/v0.2.7)　·　Android、Windows 和 Linux 已更新。macOS 客户端仍为 0.2.3，可在网页版使用新功能。
 
-- **Windows 10/11（x64）**：[下载安装器](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-win32-x64.exe)
-- **macOS（Apple 芯片）**：[DMG 安装包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-darwin-arm64.dmg) · [ZIP 压缩包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-darwin-arm64.zip)
-- **macOS（Intel）**：[DMG 安装包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-darwin-x64.dmg) · [ZIP 压缩包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-darwin-x64.zip)
-- **Linux（x64）**：[AppImage](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-linux-x86_64.AppImage) · [Debian 安装包](https://github.com/Neuxsbot/lotteryecho/releases/latest/download/LotteryEcho-0.2.3-linux-amd64.deb)
-- **Android 7.0 及以上**：[下载 0.2.6 正式签名 APK](https://github.com/Neuxsbot/lotteryecho/releases/download/v0.2.3/LotteryEcho-Android-0.2.6.apk) · [官网备用下载](https://lotteryecho.tokenme.space/downloads/LotteryEcho-Android-0.2.6.apk)
+- **Windows 10/11（x64）**：[下载安装器](https://github.com/Neuxsbot/lotteryecho/releases/download/v0.2.7/LotteryEcho-0.2.7-win32-x64.exe)
+- **macOS（Apple 芯片）**：[DMG 安装包](https://github.com/Neuxsbot/lotteryecho/releases/download/v0.2.3/LotteryEcho-0.2.3-darwin-arm64.dmg) · [ZIP 压缩包](https://github.com/Neuxsbot/lotteryecho/releases/download/v0.2.3/LotteryEcho-0.2.3-darwin-arm64.zip)
+- **macOS（Intel）**：[DMG 安装包](https://github.com/Neuxsbot/lotteryecho/releases/download/v0.2.3/LotteryEcho-0.2.3-darwin-x64.dmg) · [ZIP 压缩包](https://github.com/Neuxsbot/lotteryecho/releases/download/v0.2.3/LotteryEcho-0.2.3-darwin-x64.zip)
+- **Linux（x64）**：[AppImage](https://github.com/Neuxsbot/lotteryecho/releases/download/v0.2.7/LotteryEcho-0.2.7-linux-x86_64.AppImage) · [Debian 安装包](https://github.com/Neuxsbot/lotteryecho/releases/download/v0.2.7/LotteryEcho-0.2.7-linux-amd64.deb)
+- **Android 7.0 及以上**：[下载 0.2.7 正式签名 APK](https://github.com/Neuxsbot/lotteryecho/releases/download/v0.2.7/LotteryEcho-Android-0.2.7.apk) · [官网备用下载](https://lotteryecho.tokenme.space/downloads/LotteryEcho-Android-0.2.7.apk)
 - **iPhone / iPad**　[用 Safari 打开网页版](https://lotteryecho.tokenme.space/)，可选“添加到主屏幕”。目前尚无正式签名的 IPA。
 - **网页版**：[立即打开回声工作台](https://lotteryecho.tokenme.space/)
 
-macOS 安装包目前未进行 Apple 公证，首次打开可能需要在系统安全提示中手动允许。
+Windows 安装包尚未进行代码签名。macOS 安装包目前未进行 Apple 公证，首次打开可能需要在系统安全提示中手动允许。
 
 ### Android 手机端
 
-![回声 Android 0.2.6 切换模型和思考深度、按住说话、上滑取消](assets/screenshots/lotteryecho-android-026.png)
+![回声 Android 0.2.7 思考深度、对话生图与启动更新说明](assets/screenshots/lotteryecho-android-027.png)
 
-- **切换模型**　点顶栏模型名，左侧选分组，右侧选模型。菜单底部的五档思考深度始终可见。
+- **切换模型**　点顶栏「思考深度」，左侧选分组，右侧选模型。底部可调五档深度，收起后顶栏只显示当前深度。
 - **按住说话**　点麦克风切换到语音模式，按住输入区说话。绿色声波随音量变化，松手发送。上滑到声波变红，松手取消。也可以直接长按麦克风。
-- **输入文字和图片**　点键盘图标切回文字输入，点相机拍照，点加号选择图片或文件。
+- **输入文字和图片**　点键盘图标切回文字输入，点相机拍照，点加号选择图片或文件。图片只显示缩略图，普通文件保留文件名和扩展名。
 
 安卓客户端内置中文语音识别，录音在本机处理。首次使用请允许麦克风权限。登录后松手会将识别文字发给所选模型。专有名词、数字可能识别有误。
 
 注册完成后会回到登录框。登录后打开「我的」，可以查看余额、套餐、剩余天数和推广信息，也可以设置出生资料和私人知识库。
 
-从 0.2.4 开始，回声使用固定的安卓签名。启动时自动检查更新，发现新版会下载并校验安装包，最后由你在安卓系统中确认安装。也可在「我的 → 关于」中手动检测。
+从 0.2.4 开始，回声使用固定的安卓签名。启动时自动检查更新，发现新版会弹出简短说明并自动下载。校验通过后会打开系统安装确认，或选择「稍后安装」。手动检测入口在「我的 → 关于」。
 
 如果手机上装过旧调试版，请先备份仅保存在本机的资料，再卸载旧版并安装正式签名版。旧版与正式版签名不同，无法直接覆盖。
 
